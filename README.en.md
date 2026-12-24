@@ -6,13 +6,13 @@ English | [简体中文](README.md)
 
 > This project is for adults only. If you are under 18, do not download, build, install or use it.
 
-JMComicCu is a third-party Android comic client. The interface is built on [ZeroUI](https://github.com/Xocio/ZeroUI), so every page can switch between a Miuix look and a Material 3 look. Protocol, networking and image handling come from the `core` module of [JMComicX](https://github.com/Sakura-TWT/JMComicX).
+JMComicCu is a third-party Android comic client. The interface is built on [ZeroUI](https://github.com/Nagikun0/ZeroUI), so every page can switch between a Miuix look and a Material 3 look. Protocol, networking and image handling come from the `core` module of [JMComicX](https://github.com/Sakura-TWT/JMComicX).
 
 JMComicCu is not affiliated with, endorsed by or authorized by JMComic or its operators. The repository does not provide or store any comics; everything the app shows comes from third-party services the user chooses to access.
 
 ## About this project
 
-This project reinvents the wheel. Excellent projects such as [JMComicX](https://github.com/Sakura-TWT/JMComicX) and [jmcomic-miuix](https://github.com/137458/jmcomic-miuix) already exist. I first meant to improve them, but did not want to open pull requests and depend on others, so I rewrote one for my own use on top of [ZeroUI](https://github.com/Xocio/ZeroUI), with those two repositories as references, and released it under GPL-3.0.
+This project reinvents the wheel. Excellent projects such as [JMComicX](https://github.com/Sakura-TWT/JMComicX) and [jmcomic-miuix](https://github.com/137458/jmcomic-miuix) already exist. I first meant to improve them, but did not want to open pull requests and depend on others, so I rewrote one for my own use on top of [ZeroUI](https://github.com/Nagikun0/ZeroUI), with those two repositories as references, and released it under GPL-3.0.
 
 Feel free to pick whichever project suits you best. Thank you!
 
@@ -65,7 +65,7 @@ The live tests in `core` are skipped unless the environment variable `JMX_LIVE=1
 - [Sakura-TWT/JMComicX](https://github.com/Sakura-TWT/JMComicX): the original project of the `core` module and the image restoration.
 - [137458/jmcomic-miuix](https://github.com/137458/jmcomic-miuix): reference for features and interaction.
 - [HapeLee/JMComicX](https://github.com/HapeLee/JMComicX): a fork of JMComicX that the `core` module was taken from.
-- [Xocio/ZeroUI](https://github.com/Xocio/ZeroUI): the UI framework.
+- [Nagikun0/ZeroUI](https://github.com/Nagikun0/ZeroUI): the UI framework.
 - [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix), Jetpack Compose, OkHttp, Coil and other open source projects.
 
 Licenses of third-party code and dependencies are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

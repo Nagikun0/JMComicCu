@@ -8,7 +8,7 @@ JMComicCu 以 GPL-3.0 发布，其中包含以下第三方代码与依赖，它�
 | --- | --- | --- |
 | `core/` | [Sakura-TWT/JMComicX](https://github.com/Sakura-TWT/JMComicX) 的 `core` 模块（取自其分支 [HapeLee/JMComicX](https://github.com/HapeLee/JMComicX)），保留原包名 `io.kazusa.jmcomic.core` | GPL-3.0 |
 | `app/.../comic/ComicImages.kt` 中的分段图片还原解码器 | 根据 JMComicX 阅读器的实现改写 | GPL-3.0 |
-| `kit/`、`app/` 的界面框架 | [Xocio/ZeroUI](https://github.com/Xocio/ZeroUI) | Apache-2.0 |
+| `kit/`、`app/` 的界面框架 | [Nagikun0/ZeroUI](https://github.com/Nagikun0/ZeroUI) | Apache-2.0 |
 | `kit/src/main/java/com/zeroui/kit/effect` 中带 `compose-miuix-ui contributors` 版权头的文件 | Miuix | Apache-2.0 |
 | `kit/src/main/java/com/zeroui/kit/glass` 中的液态玻璃控件与手势动画 | AndroidLiquidGlass 示例 | Apache-2.0 |
 

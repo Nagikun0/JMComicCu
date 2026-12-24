@@ -6,13 +6,13 @@
 
 > 本项目面向成年用户；未满 18 周岁请勿下载、编译、安装或使用。
 
-JMComicCu 是一个 Android 第三方漫画客户端。界面基于 [ZeroUI](https://github.com/Xocio/ZeroUI)，同一套页面可以在 Miuix 与 Material 3 两种风格间切换；协议、网络与图片处理沿用 [JMComicX](https://github.com/Sakura-TWT/JMComicX) 的 `core` 模块。
+JMComicCu 是一个 Android 第三方漫画客户端。界面基于 [ZeroUI](https://github.com/Nagikun0/ZeroUI)，同一套页面可以在 Miuix 与 Material 3 两种风格间切换；协议、网络与图片处理沿用 [JMComicX](https://github.com/Sakura-TWT/JMComicX) 的 `core` 模块。
 
 JMComicCu 与 JMComic / 禁漫天堂及其关联方没有隶属、合作、授权或官方认可关系。仓库不提供、不存储漫画内容，应用显示的数据来自用户主动访问的第三方服务。
 
 ## 项目说明
 
-本项目是重复造轮子的项目。已有 [JMComicX](https://github.com/Sakura-TWT/JMComicX)、[jmcomic-miuix](https://github.com/137458/jmcomic-miuix) 等优秀的项目，我原本想在它们的基础上完善，但是懒得提交 PR，毕竟受制于人，所以干脆基于 [ZeroUI](https://github.com/Xocio/ZeroUI)，参考上面两个仓库重新写了一份自用，并以 GPL-3.0 开源。
+本项目是重复造轮子的项目。已有 [JMComicX](https://github.com/Sakura-TWT/JMComicX)、[jmcomic-miuix](https://github.com/137458/jmcomic-miuix) 等优秀的项目，我原本想在它们的基础上完善，但是懒得提交 PR，毕竟受制于人，所以干脆基于 [ZeroUI](https://github.com/Nagikun0/ZeroUI)，参考上面两个仓库重新写了一份自用，并以 GPL-3.0 开源。
 
 你可以自由选择更好的项目，谢谢！
 
@@ -65,7 +65,7 @@ bash tools/ci.sh
 - [Sakura-TWT/JMComicX](https://github.com/Sakura-TWT/JMComicX)：`core` 模块与图片还原实现的原项目。
 - [137458/jmcomic-miuix](https://github.com/137458/jmcomic-miuix)：功能与交互的参考。
 - [HapeLee/JMComicX](https://github.com/HapeLee/JMComicX)：JMComicX 的分支，`core` 模块取自此处。
-- [Xocio/ZeroUI](https://github.com/Xocio/ZeroUI)：界面框架。
+- [Nagikun0/ZeroUI](https://github.com/Nagikun0/ZeroUI)：界面框架。
 - [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix)、Jetpack Compose、OkHttp、Coil 等开源项目。
 
 第三方代码与依赖的许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

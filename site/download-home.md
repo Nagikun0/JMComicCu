@@ -26,5 +26,5 @@ import rel from './.vitepress/release.json'
     <p class="dl-sub">{{ rel.version }}</p>
   </header>
   <DownloadCard />
-  <p class="dl-foot"><a href="https://github.com/Xocio/JMComicCu">源代码</a><span class="dl-dot">·</span><a href="/download">全部文件</a></p>
+  <p class="dl-foot"><a href="https://github.com/Nagikun0/JMComicCu">源代码</a><span class="dl-dot">·</span><a href="/download">全部文件</a></p>
 </div>

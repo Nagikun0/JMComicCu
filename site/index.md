@@ -14,7 +14,7 @@ hero:
       link: /download
     - theme: alt
       text: GitHub
-      link: https://github.com/Xocio/JMComicCu
+      link: https://github.com/Nagikun0/JMComicCu
 
 features:
   - title: 按口味推荐

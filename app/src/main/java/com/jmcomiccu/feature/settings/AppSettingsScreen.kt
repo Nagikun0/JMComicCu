@@ -94,7 +94,7 @@ import com.zeroui.kit.components.PressFeedback
 import kotlin.math.roundToInt
 
 /** Repository used for update checks and the source link. */
-const val AppRepository = "Xocio/JMComicCu"
+const val AppRepository = "Nagikun0/JMComicCu"
 
 /** Download site. */
 const val AppSiteUrl = "wedeep.top"
@@ -549,7 +549,7 @@ fun AboutPage(
 private data class Contributor(val name: String, val roleRes: Int, val url: String, val avatarRes: Int)
 
 private val Contributors = listOf(
-    Contributor("Xocio", R.string.contributor_role_author, "https://github.com/Xocio", R.drawable.contributor_xocio),
+    Contributor("Nagi", R.string.contributor_role_author, "https://github.com/Nagikun0", R.drawable.contributor_xocio),
 )
 
 /** Contributor list. */

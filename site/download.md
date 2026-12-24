@@ -3,7 +3,7 @@
 <script setup>
 import rel from './.vitepress/release.json'
 const MIRROR = 'https://dl.wedeep.top/'
-const GH = 'https://github.com/Xocio/JMComicCu/releases'
+const GH = 'https://github.com/Nagikun0/JMComicCu/releases'
 const files = [{ label: 'JMComicCu 应用', fit: 'Android 8.0+', a: rel.app }]
   .map((f) => ({ ...f, file: f.a?.file || '', sha: f.a?.sha256 || '', url: f.a?.file ? MIRROR + f.a.file : '' }))
 </script>
